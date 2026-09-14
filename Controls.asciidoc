@@ -1,0 +1,7 @@
+Controls.
+
+POSITIVE https://private-user-images.githubusercontent.com/282151883/651430708-b199d2f7-2026-4654-bdcf-b1327d5faedb.png
+
+NEGATIVE https://private-user-images.githubusercontent.com/99999999/12345678-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee.png
+
+DISCRIM  https://private-user-images.githubusercontent.com/999999/1-9efcc629-aaed-4bb5-9bf7-b265c10c8c84.png
